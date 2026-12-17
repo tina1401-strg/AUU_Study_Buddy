@@ -1,8 +1,3 @@
-# Create environment:
-	python -m venv .venv
-	pip install --upgrade flask
-	pip freeze > requirements.txt
-
 # Clones repository/Use the requirements:
 	git clone <URL to Repo>
 	cd <REPO>
